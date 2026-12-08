@@ -1,8 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
 *.IMG
 *.JP2
-*.img
-*.jp2
-*.pt
+*.tif
 *.onnx
-__pycache__/
-.DS_Store
+*.pt
+!weights/multimodal_fromcoco_1024_best.pt

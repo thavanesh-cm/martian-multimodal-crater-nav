@@ -1,0 +1,6 @@
+Gate_Variant,TP,FP,FN,P_%,P_CI95,R_%,R_CI95,F1,ZH6_FP,KeepOut_m2,KeepOut_%
+1. Ungated Raw Multimodal (c >= 0.50),13,141,8,8.4,"[5.0, 13.9]",61.9,"[40.9, 79.2]",0.149,1,116186,0.999
+2a. Stage-1 GT Depth+Slope Rule Alone (no 8-sector),11,6,10,64.7,"[41.3, 82.7]",52.4,"[32.4, 71.7]",0.579,1,12987,0.112
+2b. Alg-1 Depth+Slope Cutoffs Alone (no concavity),13,8,8,61.9,"[40.9, 79.2]",61.9,"[40.9, 79.2]",0.619,1,20724,0.178
+2c. Alg-1 Depth+Slope + D_core Floor (no 8-sector),13,5,8,72.2,"[49.1, 87.5]",61.9,"[40.9, 79.2]",0.667,1,20724,0.178
+3. Full Alg-1 (+ 8-Sector & Opposing-Pair Check),13,3,8,81.2,"[57.0, 93.4]",61.9,"[40.9, 79.2]",0.703,1,20724,0.178
