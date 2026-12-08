@@ -1,0 +1,16 @@
+Split,Patch_ID,Region,Optical_Product,DTM_Product,GSD_dx_m,GSD_dy_m,Window_Shape_px,Valid_Frac
+test_unseen_region,Arcadia_P1,Arcadia Planitia,unknown,unknown,1.003,1.003,997x997,1.0
+test_unseen_region,Arcadia_P2,Arcadia Planitia,unknown,unknown,1.003,1.003,997x997,1.0
+test_unseen_region,Arcadia_P3,Arcadia Planitia,unknown,unknown,1.003,1.003,997x997,1.0
+test_unseen_region,Gale_P1,Gale Crater,unknown,unknown,1.0118,1.0118,988x988,1.0
+test_unseen_region,Gale_P2,Gale Crater,unknown,unknown,1.0118,1.0118,988x988,1.0
+test_unseen_region,Gale_P3,Gale Crater,unknown,unknown,1.0118,1.0118,988x988,1.0
+test_unseen_region,Jezero_P1,Jezero Crater,unknown,unknown,1.0097,1.0097,990x990,1.0
+test_unseen_region,Jezero_P2,Jezero Crater,unknown,unknown,1.0097,1.0097,990x990,1.0
+test_unseen_region,Jezero_P3,Jezero Crater,unknown,unknown,1.0097,1.0097,990x990,1.0
+test_unseen_region,Meridiani_P1,Meridiani Planum,unknown,unknown,1.0119,1.0119,988x988,1.0
+test_unseen_region,Meridiani_P2,Meridiani Planum,unknown,unknown,1.0119,1.0119,988x988,1.0
+test_unseen_region,Meridiani_P3,Meridiani Planum,unknown,unknown,1.0119,1.0119,988x988,1.0
+test_unseen_region,Oxia_P1,Oxia Planum,unknown,unknown,1.0097,1.0097,990x990,1.0
+test_unseen_region,Oxia_P2,Oxia Planum,unknown,unknown,1.0097,1.0097,990x990,1.0
+test_unseen_region,Oxia_P3,Oxia Planum,unknown,unknown,1.0097,1.0097,990x990,1.0

@@ -1,0 +1,14 @@
+{
+  "patch_id": "Gale_P3",
+  "region": "Gale Crater",
+  "dem_col": 7214,
+  "dem_row": 22088,
+  "width_px": 988,
+  "height_px": 988,
+  "dx_m": 1.01177,
+  "dy_m": 1.01177,
+  "n_total": 0,
+  "n_hazardous": 0,
+  "n_shallow": 0,
+  "craters": []
+}

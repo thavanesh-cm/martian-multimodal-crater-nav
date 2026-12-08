@@ -1,0 +1,6 @@
+Planner,N_Routes,Path_Found_%,Safe_Success_%,Tipping_Col_%,GT_Crater_Intr_%,GT_Crater_Intr_m,Min_GT_Haz_Clr_m,Detour_Pct_Mean,Detour_Pct_Std,Energy_Proxy_m,Max_Slope_Mean,Max_Slope_Std,Min_Turn_R_m,AStar_ms_Mean,Smooth_ms_Mean
+Binary_Occupancy,100,61.0,61.0,0.0,0.0,0.0,604.73,9.59,15.76,665.31,11.89,4.26,40.4,3.44,0.13
+Geo_Continuous,100,100.0,96.0,2.0,2.0,0.1,674.08,14.49,34.36,687.57,13.64,6.68,21.88,6.55,0.25
+Semantic_2D_Only,100,98.0,67.0,31.0,3.0,4.03,681.06,4.92,2.2,660.28,22.45,15.04,39.0,7.44,0.21
+BBox_DEM_Fusion,100,100.0,96.0,2.0,2.0,0.1,674.4,14.56,34.34,688.24,13.65,6.68,21.85,6.44,0.21
+Proposed_MultiModal,100,100.0,96.0,2.0,2.0,0.1,674.4,14.53,34.34,688.04,13.64,6.68,21.83,6.39,0.21

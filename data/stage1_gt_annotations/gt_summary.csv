@@ -1,0 +1,16 @@
+Patch_ID,Region,GT_Total,GT_Hazardous,GT_Shallow,Min_Diam_m,Max_Diam_m,Max_BowlDepth_m
+Arcadia_P1,Arcadia Planitia,3,3,0,55.2,735.5,70.7
+Arcadia_P2,Arcadia Planitia,1,1,0,670.8,670.8,124.36
+Arcadia_P3,Arcadia Planitia,2,2,0,64.3,816.0,74.0
+Gale_P1,Gale Crater,0,0,0,0.0,0.0,0.0
+Gale_P2,Gale Crater,4,0,4,9.3,15.2,0.23
+Gale_P3,Gale Crater,0,0,0,0.0,0.0,0.0
+Jezero_P1,Jezero Crater,0,0,0,0.0,0.0,0.0
+Jezero_P2,Jezero Crater,8,0,8,6.0,23.0,0.3
+Jezero_P3,Jezero Crater,6,0,6,8.1,37.9,0.17
+Meridiani_P1,Meridiani Planum,45,3,42,5.1,720.0,63.46
+Meridiani_P2,Meridiani Planum,6,0,6,10.6,344.0,4.95
+Meridiani_P3,Meridiani Planum,32,0,32,8.3,47.8,0.48
+Oxia_P1,Oxia Planum,66,7,59,7.7,72.4,3.38
+Oxia_P2,Oxia Planum,93,10,83,8.3,266.1,24.74
+Oxia_P3,Oxia Planum,55,3,52,11.2,615.8,33.97

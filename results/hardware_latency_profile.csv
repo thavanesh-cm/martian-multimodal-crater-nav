@@ -1,0 +1,4 @@
+Model,Backend,Mean_ms,Std_ms,Size_MB
+Multimodal_YOLO11s_seg_1024 (1-tile),Apple M4 MPS,55.84,0.32,20.62
+Multimodal_YOLO11s_seg_1024 (1-tile),PyTorch CPU (FP32),232.78,0.77,20.62
+Multimodal_YOLO11s_seg_1024 (1-tile),ONNX Runtime CPU,370.42,7.08,40.78

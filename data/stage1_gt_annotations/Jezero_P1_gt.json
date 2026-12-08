@@ -1,0 +1,14 @@
+{
+  "patch_id": "Jezero_P1",
+  "region": "Jezero Crater",
+  "dem_col": 1443,
+  "dem_row": 480,
+  "width_px": 990,
+  "height_px": 990,
+  "dx_m": 1.00966,
+  "dy_m": 1.00966,
+  "n_total": 0,
+  "n_hazardous": 0,
+  "n_shallow": 0,
+  "craters": []
+}

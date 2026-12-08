@@ -1,0 +1,8 @@
+*.IMG
+*.JP2
+*.img
+*.jp2
+*.pt
+*.onnx
+__pycache__/
+.DS_Store

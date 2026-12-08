@@ -1,0 +1,2 @@
+All2D_P,All2D_R,All2D_F1,RoverHaz_TP,RoverHaz_FP,RoverHaz_FN,RoverHaz_P,RoverHaz_P_CI95,RoverHaz_R,RoverHaz_R_CI95,RoverHaz_F1,AllHaz_TP,AllHaz_FP,AllHaz_F1,ZeroPatch_FP,Hits,FPs
+0.8774,0.4237,0.5714,13,3,8,0.8125,"[0.570, 0.934]",0.619,"[0.409, 0.792]",0.7027,14,3,0.6087,1,Arcadia_P1:0/2 | Arcadia_P3:0/1 | Meridiani_P1:2/2 | Oxia_P1:4/6 | Oxia_P2:5/8 | Oxia_P3:2/2,"Jezero_P1:1, Oxia_P1:2"

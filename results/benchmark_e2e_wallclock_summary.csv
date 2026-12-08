@@ -1,0 +1,3 @@
+Backend,Cold_Patch0_ms,MapBuild_Mean_ms,RouteQuery_Mean_ms,E2E_Mean_ms,E2E_SD_ms,E2E_Median_ms,E2E_P95_ms,Throughput_Hz
+Apple M4 MPS,1699.8,351.74,5.89,357.63,97.17,316.06,517.84,2.8
+ONNX Runtime CPU,725.2,643.42,5.64,649.06,88.07,608.39,797.39,1.54

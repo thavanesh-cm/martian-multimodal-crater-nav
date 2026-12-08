@@ -1,0 +1,10 @@
+# Environment: macOS-27.2.1-arm64-arm-64bit | Python 3.10.21
+torch==2.14.0
+ultralytics==8.4.153
+onnxruntime==1.23.2
+opencv-python==4.11.0.86
+scipy==1.13.1
+numpy==2.2.6
+pandas==2.3.3
+matplotlib==3.10.9
+PyYAML==6.0.3

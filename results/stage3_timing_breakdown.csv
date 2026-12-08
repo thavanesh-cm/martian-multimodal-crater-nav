@@ -1,0 +1,16 @@
+Patch_ID,Region,GT_Total,GT_Haz,GT_Haz_Rover,Pred_All,Pred_Haz,Pred_3D_Rejected,Prep_MM_ms,YOLO_1Tile_ms,Slope_ms,Fusion_Az3D_ms
+Arcadia_P1,Arcadia Planitia,3,3,2,0,0,0,195.21,1346.26,11.44,5.07
+Arcadia_P2,Arcadia Planitia,1,1,0,1,0,1,192.63,88.1,11.53,6.96
+Arcadia_P3,Arcadia Planitia,2,2,1,5,0,5,190.9,81.55,11.21,22.62
+Gale_P1,Gale Crater,0,0,0,0,0,0,184.2,80.14,11.42,5.06
+Gale_P2,Gale Crater,4,0,0,0,0,0,188.3,75.61,10.5,7.25
+Gale_P3,Gale Crater,0,0,0,0,0,0,189.94,72.92,11.15,8.16
+Jezero_P1,Jezero Crater,0,0,0,1,1,0,189.38,71.76,11.34,5.2
+Jezero_P2,Jezero Crater,8,0,0,2,0,2,191.76,70.57,10.65,8.76
+Jezero_P3,Jezero Crater,6,0,0,2,0,2,188.78,91.64,10.99,37.71
+Meridiani_P1,Meridiani Planum,45,3,2,11,2,9,184.34,99.16,11.26,45.79
+Meridiani_P2,Meridiani Planum,6,0,0,6,0,6,200.73,84.44,11.49,19.49
+Meridiani_P3,Meridiani Planum,32,0,0,17,0,17,194.54,103.18,11.32,54.42
+Oxia_P1,Oxia Planum,66,7,6,24,6,18,189.31,115.87,10.82,69.07
+Oxia_P2,Oxia Planum,93,10,8,60,6,54,187.68,194.72,10.31,273.49
+Oxia_P3,Oxia Planum,55,3,2,26,2,24,187.8,117.33,12.27,89.44
