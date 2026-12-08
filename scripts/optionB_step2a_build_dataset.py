@@ -18,7 +18,7 @@ import yaml
 #   ZERO overlapping-tile leakage between train and val.
 # - Untouched Roboflow unseen test split (57 imgs) preserved for fair comparison.
 # ==============================================================================
-MANIFEST_CSV = Path("hirise_train_patches/train_patches_manifest.csv")
+MANIFEST_CSV = (Path(__file__).resolve().parent.parent / "manifests" / "test_patches_manifest.csv" if (Path(__file__).resolve().parent.parent / "manifests" / "test_patches_manifest.csv").exists() else Path("hirise_train_patches/train_patches_manifest.csv"))
 ANN_DIR = Path("hirise_train_annotations")
 OUT_DATASET = Path("dataset_optionB_unified")
 

@@ -24,7 +24,8 @@ for k in [
     if k in mpl.rcParams:
         mpl.rcParams[k] = []
 
-GT_DIR = Path("hirise_gt_annotations")
+_REPO_GT = Path(__file__).resolve().parent.parent / "data" / "stage1_gt_annotations"
+GT_DIR = _REPO_GT if _REPO_GT.exists() else Path("hirise_gt_annotations")
 GT_DIR.mkdir(exist_ok=True)
 
 # Objective physical thresholds (slope-invariant plane-detrended bowl depth + rim slope)

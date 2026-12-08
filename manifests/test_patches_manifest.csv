@@ -1,16 +1,16 @@
-Split,Patch_ID,Region,Optical_Product,DTM_Product,GSD_dx_m,GSD_dy_m,Window_Shape_px,Valid_Frac
-test_unseen_region,Arcadia_P1,Arcadia Planitia,unknown,unknown,1.003,1.003,997x997,1.0
-test_unseen_region,Arcadia_P2,Arcadia Planitia,unknown,unknown,1.003,1.003,997x997,1.0
-test_unseen_region,Arcadia_P3,Arcadia Planitia,unknown,unknown,1.003,1.003,997x997,1.0
-test_unseen_region,Gale_P1,Gale Crater,unknown,unknown,1.0118,1.0118,988x988,1.0
-test_unseen_region,Gale_P2,Gale Crater,unknown,unknown,1.0118,1.0118,988x988,1.0
-test_unseen_region,Gale_P3,Gale Crater,unknown,unknown,1.0118,1.0118,988x988,1.0
-test_unseen_region,Jezero_P1,Jezero Crater,unknown,unknown,1.0097,1.0097,990x990,1.0
-test_unseen_region,Jezero_P2,Jezero Crater,unknown,unknown,1.0097,1.0097,990x990,1.0
-test_unseen_region,Jezero_P3,Jezero Crater,unknown,unknown,1.0097,1.0097,990x990,1.0
-test_unseen_region,Meridiani_P1,Meridiani Planum,unknown,unknown,1.0119,1.0119,988x988,1.0
-test_unseen_region,Meridiani_P2,Meridiani Planum,unknown,unknown,1.0119,1.0119,988x988,1.0
-test_unseen_region,Meridiani_P3,Meridiani Planum,unknown,unknown,1.0119,1.0119,988x988,1.0
-test_unseen_region,Oxia_P1,Oxia Planum,unknown,unknown,1.0097,1.0097,990x990,1.0
-test_unseen_region,Oxia_P2,Oxia Planum,unknown,unknown,1.0097,1.0097,990x990,1.0
-test_unseen_region,Oxia_P3,Oxia Planum,unknown,unknown,1.0097,1.0097,990x990,1.0
+Split,Patch_ID,Region,Optical_Product,DTM_Product,GSD_dx_m,GSD_dy_m,Window_Shape_px,Valid_Frac,DEM_Col,DEM_Row,Width_px,Height_px,Coarse_Mean_Slope_deg,Coarse_P95_Slope_deg
+test_unseen_region,Arcadia_P1,Arcadia Planitia,ESP_025801_2185_RED_A_01_ORTHO.JP2,DTEEC_025735_2185_025801_2185_A01.IMG,1.003,1.003,997x997,1.0,2003,5002,997,997,16.44,39.31
+test_unseen_region,Arcadia_P2,Arcadia Planitia,ESP_025801_2185_RED_A_01_ORTHO.JP2,DTEEC_025735_2185_025801_2185_A01.IMG,1.003,1.003,997x997,1.0,3005,6003,997,997,14.94,37.26
+test_unseen_region,Arcadia_P3,Arcadia Planitia,ESP_025801_2185_RED_A_01_ORTHO.JP2,DTEEC_025735_2185_025801_2185_A01.IMG,1.003,1.003,997x997,1.0,2003,6503,997,997,16.14,32.36
+test_unseen_region,Gale_P1,Gale Crater,PSP_009716_1755_RED_A_01_ORTHO.JP2,DTEEC_009650_1755_009716_1755_U01.IMG,1.0118,1.0118,988x988,1.0,3366,23049,988,988,15.27,36.95
+test_unseen_region,Gale_P2,Gale Crater,PSP_009716_1755_RED_A_01_ORTHO.JP2,DTEEC_009650_1755_009716_1755_U01.IMG,1.0118,1.0118,988x988,1.0,5771,23049,988,988,16.33,34.55
+test_unseen_region,Gale_P3,Gale Crater,PSP_009716_1755_RED_A_01_ORTHO.JP2,DTEEC_009650_1755_009716_1755_U01.IMG,1.0118,1.0118,988x988,1.0,7214,22088,988,988,15.03,32.59
+test_unseen_region,Jezero_P1,Jezero Crater,ESP_048842_1985_RED_A_01_ORTHO.JP2,DTEEC_048842_1985_048908_1985_U01.IMG,1.0097,1.0097,990x990,1.0,1443,480,990,990,7.29,21.96
+test_unseen_region,Jezero_P2,Jezero Crater,ESP_048842_1985_RED_A_01_ORTHO.JP2,DTEEC_048842_1985_048908_1985_U01.IMG,1.0097,1.0097,990x990,1.0,3848,480,990,990,5.34,20.05
+test_unseen_region,Jezero_P3,Jezero Crater,ESP_048842_1985_RED_A_01_ORTHO.JP2,DTEEC_048842_1985_048908_1985_U01.IMG,1.0097,1.0097,990x990,1.0,1443,6246,990,990,6.13,17.87
+test_unseen_region,Meridiani_P1,Meridiani Planum,ESP_021747_1780_RED_A_01_ORTHO.JP2,DTEEC_021747_1780_022380_1780_U01.IMG,1.0119,1.0119,988x988,1.0,1924,6726,988,988,6.8,24.67
+test_unseen_region,Meridiani_P2,Meridiani Planum,ESP_021747_1780_RED_A_01_ORTHO.JP2,DTEEC_021747_1780_022380_1780_U01.IMG,1.0119,1.0119,988x988,1.0,962,4323,988,988,1.0,2.48
+test_unseen_region,Meridiani_P3,Meridiani Planum,ESP_021747_1780_RED_A_01_ORTHO.JP2,DTEEC_021747_1780_022380_1780_U01.IMG,1.0119,1.0119,988x988,1.0,3368,11530,988,988,1.01,2.34
+test_unseen_region,Oxia_P1,Oxia Planum,ESP_037136_1985_RED_A_01_ORTHO.JP2,DTEEC_037070_1985_037136_1985_L01.IMG,1.0097,1.0097,990x990,1.0,1442,1921,990,990,5.15,20.0
+test_unseen_region,Oxia_P2,Oxia Planum,ESP_037136_1985_RED_A_01_ORTHO.JP2,DTEEC_037070_1985_037136_1985_L01.IMG,1.0097,1.0097,990x990,1.0,5770,16809,990,990,3.58,13.34
+test_unseen_region,Oxia_P3,Oxia Planum,ESP_037136_1985_RED_A_01_ORTHO.JP2,DTEEC_037070_1985_037136_1985_L01.IMG,1.0097,1.0097,990x990,1.0,1923,12967,990,990,3.55,11.34

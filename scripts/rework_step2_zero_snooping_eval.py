@@ -51,6 +51,13 @@ CONF_GRID = [0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50]
 
 
 def locate_weight(filename: str, required: bool = True) -> Path | None:
+    repo_weights = Path(__file__).resolve().parent.parent / 'weights' / filename
+    if repo_weights.exists():
+        return repo_weights
+    cwd_weights = Path('weights') / filename
+    if cwd_weights.exists():
+        return cwd_weights
+
     candidates = [
         Path("runs_optionB") / filename,
         Path(".") / filename,

@@ -23,7 +23,9 @@ from ultralytics import YOLO
 # PHASE 3 (v3): NON-CIRCULAR, PHYSICS-ACCURATE 5-PLANNER NAVIGATION ENGINE
 # ==============================================================================
 ELEV_DIR = Path("elevation_data")
-PATCHES_CSV = Path("phase1_audit_outputs/candidate_patches.csv")
+_REPO_ROOT = Path(__file__).resolve().parent.parent
+_REPO_MANIFEST = _REPO_ROOT / "manifests" / "test_patches_manifest.csv"
+PATCHES_CSV = _REPO_MANIFEST if _REPO_MANIFEST.exists() else Path("phase1_audit_outputs/candidate_patches.csv")
 DEFAULT_WEIGHTS = Path("phase2_benchmark_outputs/yolo11s_seg/weights/best.pt")
 
 REGION_FILES = {
@@ -71,8 +73,24 @@ def load_hirise_patch(region: str, dem_col: int, dem_row: int, width_px: int, he
     """Load geospatially co-registered DEM + optical grayscale patch via window bounds."""
     t0 = time.perf_counter()
     dem_file, opt_file = REGION_FILES[region]
-    dem_path = ELEV_DIR / region / dem_file
-    opt_path = ELEV_DIR / region / opt_file
+    def _find_raster(reg_name: str, fname: str) -> Path:
+        repo_root = Path(__file__).resolve().parent.parent
+        for cand in (
+            repo_root / "data" / "hirise_rasters" / reg_name / fname,
+            repo_root / "data" / "hirise_rasters" / fname,
+            Path("data/hirise_rasters") / reg_name / fname,
+            Path("data/hirise_rasters") / fname,
+            repo_root / "elevation_data" / reg_name / fname,
+            ELEV_DIR / reg_name / fname,
+        ):
+            if cand.exists():
+                return cand
+        raise FileNotFoundError(
+            f"HiRISE raster '{fname}' not found. Download PDS products from manifests/hirise_pds_products.csv "
+            f"into data/hirise_rasters/ (or elevation_data/{reg_name}/)."
+        )
+    dem_path = _find_raster(region, dem_file)
+    opt_path = _find_raster(region, opt_file)
 
     with rasterio.open(dem_path) as src_dem, rasterio.open(opt_path) as src_opt:
         dem_dx, dem_dy = src_dem.res

@@ -259,7 +259,7 @@ def make_fig3_4row(showcase: dict):
             cv2.drawContours(ov_u8, cnts, -1, (0, 235, 255), 2)
 
         ax0.imshow(ov_u8)
-        tag = " [FAILURE: Missed Dust-Mantled Craters]" if pid == "Arcadia_P1" else ""
+        tag = " [FAILURE: Missed Mantled Depressions]" if pid == "Arcadia_P1" else ""
         ax0.set_title(
             f"{sc['Region']} ({pid}) — Route {sc['Route_ID']}{tag}\n"
             f"YOLO+3D Hazards ({sc['n_pred_haz']}) | 3D-Rejected ({sc['n_pred_rej']}) | GT RoverHaz ({sc['n_gt_rov']})",

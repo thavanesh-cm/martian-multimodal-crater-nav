@@ -19,10 +19,11 @@ from rework_step3_build_multimodal_kaggle import build_multimodal_bgr
 # ==============================================================================
 # ITEM 4: TRUE SINGLE-TIMER END-TO-END WALL-CLOCK BENCHMARK (MPS vs. ONNX CPU)
 # ==============================================================================
-MM_PT = Path("runs_optionB/multimodal_fromcoco_1024_best.pt")
+_REPO_ROOT = Path(__file__).resolve().parent.parent
+MM_PT = (_REPO_ROOT / "weights/multimodal_fromcoco_1024_best.pt") if (_REPO_ROOT / "weights/multimodal_fromcoco_1024_best.pt").exists() else Path("runs_optionB/multimodal_fromcoco_1024_best.pt")
 OUT_DIR = Path("stage3_final_multimodal_outputs")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
-ROUTES_3A_CSV = OUT_DIR / "benchmark_3a_regional100_raw.csv"
+ROUTES_3A_CSV = (OUT_DIR / "benchmark_3a_regional100_raw.csv") if (OUT_DIR / "benchmark_3a_regional100_raw.csv").exists() else (_REPO_ROOT / "results" / "benchmark_3a_regional100_raw.csv")
 
 CONF_THR = 0.50
 EXTENT_MAX = 0.90
